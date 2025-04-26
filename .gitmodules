@@ -1,0 +1,3 @@
+[submodule "lib-ext/AnimatedValues"]
+	path = lib-ext/AnimatedValues
+	url = https://github.com/sporniket/AnimatedValues
