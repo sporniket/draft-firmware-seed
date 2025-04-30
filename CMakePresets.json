@@ -1,0 +1,20 @@
+{
+    "version": 8,
+    "cmakeMinimumRequired": {
+        "major": 3,
+        "minor": 28,
+        "patch": 0
+    },
+    "configurePresets":[
+        {
+            "name": "rpi-pico-csdk-pico1",
+            "displayName" : "Raspberry Pico -- Pico 1",
+            "binaryDir": "${sourceDir}/.build-rpi-pico-csdk-pico1",
+            "cacheVariables": {
+                "TARGET_VENDOR__RASPBERRY_PI": "rpi",
+                "TARGET_PLATFORM__PICO": "rp2040",
+                "TARGET_BOARD__PICO": "pico1"
+            }
+        }
+    ]
+}

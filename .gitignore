@@ -1,0 +1,6 @@
+# build dirs
+.build*
+
+# explicitely local files and dirs 
+local.*
+
