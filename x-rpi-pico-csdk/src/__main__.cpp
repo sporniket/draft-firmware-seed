@@ -4,7 +4,7 @@
 // Using direct gpio access
 
 #include "pico/stdlib.h"
-#include "AnimatedBool.hpp"
+#include "cmspk/animval.hpp"
 
 using cmspk::animval::AnimatedBool ;
 
@@ -15,7 +15,7 @@ using cmspk::animval::AnimatedBool ;
 #endif
 
 #ifndef LED_DELAY_MS
-#define LED_DELAY_MS 50
+#define LED_DELAY_MS 100
 #endif
 
 // Perform initialisation
