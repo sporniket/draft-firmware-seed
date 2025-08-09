@@ -50,6 +50,8 @@ if (
         # platform independant code
         ## lib-ext -- in order of dependency
         ../lib-ext/AnimatedValues/include
+        ../lib-ext/ucdevices/include
+        ../lib-ext/IoPins/include
         ## main code
         ../include
 

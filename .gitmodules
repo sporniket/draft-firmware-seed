@@ -1,3 +1,9 @@
 [submodule "lib-ext/AnimatedValues"]
 	path = lib-ext/AnimatedValues
 	url = https://github.com/sporniket/AnimatedValues
+[submodule "lib-ext/IoPins"]
+	path = lib-ext/IoPins
+	url = https://github.com/sporniket/IoPins
+[submodule "lib-ext/ucdevices"]
+	path = lib-ext/ucdevices
+	url = https://github.com/sporniket/ucdevices.git

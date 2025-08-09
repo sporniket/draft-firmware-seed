@@ -29,7 +29,7 @@ Invoke cmake (e.g. with the build directory being `.build-rpi-pico-csdk-pico1`)
 
 * List available the targets : `cmake --build .build-rpi-pico-csdk-pico1 --target help`
 * Build all (TO BE VERIFIED) : `cmake --build .build-rpi-pico-csdk-pico1`
-* Build firmware : `cmake --build .build-rpi-pico-csdk-pico1 --target blinky--rpi-rp2040-pico1`
+* Build firmware : `cmake --build .build-rpi-pico-csdk-pico1 -- blinky--rpi-rp2040-pico1`
 
 
 ### Upload to microcontroller

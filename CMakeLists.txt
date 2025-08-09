@@ -6,7 +6,7 @@ include(before_cmake_project__rpi_pico_sdk)
 # END -- Stuff to be done BEFORE stating project
 
 project(blinky C CXX ASM)
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD 23)
 
 add_subdirectory(x-esp-esp32-idf)
 add_subdirectory(x-rpi-pico-csdk)

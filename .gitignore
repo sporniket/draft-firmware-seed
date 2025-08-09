@@ -1,6 +1,8 @@
 # build dirs
 .build*
 
-# explicitely local files and dirs 
+# explicitely local files and dirs
 local.*
 
+# known tools local stuff
+compile_commands.json
