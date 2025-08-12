@@ -1,4 +1,35 @@
-# «MyGreatFirmare»
+# A firmware targetting multiple microcontrollers
+
+## Overview
+
+This project has several goals :
+
+* To establish how a project written for multiple microcontroller can be organized. Especially
+  there is a constant effort in separating hardware independant code from hardware dependant code.
+* To establish a workflow mainly based on `cmake` to lint or pretty-print the source code, as well
+  as building the firmware
+* To implements my ideas on a C++ hardware abstraction layer, little by little.
+
+What has been done :
+
+* For the end user, the firmware has the following features : 
+  * a status led (usually the onboard one if it exists) blinks following a sequence of 2 short pulses per second.
+  * a group of 4 push buttons (inputs) drive a group of 4 leds (outputs).
+* Code specific to a microcontroller is placed in a subproject folder named `x-{Manufacturer trigram}-{microcontroller code name}-{toolchain code name}`
+  * e.g. for Raspberry Pi (`rpi`), the "pico" board (`pico`), using the C SDK (`csdk`), the subfolder is named `x-rpi-pico-csdk`
+  * e.g. for Espressif (`esp`), the ESP32 microcontroller (`esp32`), using the Iot Development Framework (`idf`), the subfolder is named `x-esp-esp32-idf`
+* Concrete code exists for the raspberry pico
+* abstraction for GPIO, individual as well as a group of binary pins, either input or output.
+
+What has to be done :
+
+* Concrete, buildable code for the ESP32 devkit board.
+* a workflow to describe peripheral allocation and configuration, translated into a resource manager.
+* a scheduling of "tasks" that deals with implementing the features.
+* expanding the abstraction to implement
+  * SPI links ; implement some displays (ST7789 based TFT displays, e-paper, oleds...)
+  * I2C links ; implement some display (oled displays, 7/16 segments drivers, ...)
+  * ...
 
 ## How to build
 
