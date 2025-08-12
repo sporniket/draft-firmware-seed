@@ -71,4 +71,35 @@ if (
     # create map/bin/hex file etc.
     pico_add_extra_outputs(${BINARY})
 
+
+    # === Add clang-format tasks ===
+    file(GLOB_RECURSE FORMATTABLE_SOURCES
+           ./include/*.hpp
+           ./src/*.cpp
+           # ${PROJECT_SOURCE_DIR}/src-tests/*.cpp
+    )
+
+    # Custom targets for pretty printing the sources (check and perform)
+    add_custom_target(check-prettier
+        COMMAND clang-format
+        --verbose
+        --dry-run
+        --style=file
+        ${FORMATTABLE_SOURCES}
+    )
+    add_custom_target(prettier
+        COMMAND clang-format
+        --verbose
+        -i
+        --style=file
+        ${FORMATTABLE_SOURCES}
+    )
+
+    # Linter
+    add_custom_target(lint
+        COMMAND clang-tidy-19
+        ${FORMATTABLE_SOURCES}
+        DEPENDS prettier refresh-compile-db
+    )
+
 endif()
